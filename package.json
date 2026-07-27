@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/toast-manager",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Manage accessible, timed application notifications from React.",
   "keywords": [
     "accessibility",
